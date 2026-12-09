@@ -86,13 +86,13 @@ public abstract class DirectedCycleTest {
   }
 
   @Test
-  public void courseGraphHasNoCycle() {
+  public void classGraphHasNoCycle() {
     int[][] edges = {{0, 1}, {0, 2}, {1, 3}, {1, 4}, {2, 3}, {3, 5}, {5, 4}};
     assertFalse(hasCycle(directed(6, edges)));
   }
 
   @Test
-  public void courseGraphWithAnEdgeTurnedAroundHasACycle() {
+  public void classGraphWithAnEdgeTurnedAroundHasACycle() {
     // The edge 1 -> 4 is now 4 -> 1, which closes the cycle 1, 3, 5, 4.
     int[][] edges = {{0, 1}, {0, 2}, {1, 3}, {4, 1}, {2, 3}, {3, 5}, {5, 4}};
     assertTrue(hasCycle(directed(6, edges)));
