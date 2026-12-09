@@ -20,9 +20,9 @@ public final class DirectedCycleDepthFirstDemo {
     int[][] noEdgeBack = {{0, 1}, {0, 2}, {1, 2}};
     print("Example 2", 3, noEdgeBack);
 
-    // Example 3: the graph of courses. Expect false.
-    int[][] courses = {{0, 1}, {0, 2}, {1, 3}, {1, 4}, {2, 3}, {3, 5}, {5, 4}};
-    print("Example 3", 6, courses);
+    // Example 3: the graph of classes. Expect false.
+    int[][] classes = {{0, 1}, {0, 2}, {1, 3}, {1, 4}, {2, 3}, {3, 5}, {5, 4}};
+    print("Example 3", 6, classes);
 
     // Example 4: the edge between 1 and 4 turned around. Expect true.
     int[][] turned = {{0, 1}, {0, 2}, {1, 3}, {4, 1}, {2, 3}, {3, 5}, {5, 4}};
